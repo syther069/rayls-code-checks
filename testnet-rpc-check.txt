@@ -1,0 +1,7 @@
+Rayls testnet RPC check
+Run: 2026-11-29 16:37:06 UTC, from a browser on the explorer origin (testnet-explorer.rayls.com)
+Request:  POST https://testnet-rpc.rayls.com/
+          {"jsonrpc":"2.0","method":"eth_chainId","params":[],"id":1}
+Response: HTTP 200  {"id":1,"jsonrpc":"2.0","result":"0x6f5337"}
+Decoded:  0x6f5337 = 7295799, the testnet chain ID listed in the Rayls docs and in the Sovereign CLI preset.
+Read-only call. No wallet, key or transaction involved.

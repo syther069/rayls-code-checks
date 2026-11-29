@@ -29,4 +29,5 @@ The script clones both repositories, checks out the pinned commits and prints th
 ## Not covered
 
 - I did not send a transaction from this repository's scripts. Two testnet transactions from my earlier testing are on the [Rayls testnet explorer](https://testnet-explorer.rayls.com/): [shielding](https://testnet-explorer.rayls.com/tx/0xf56edae8e669fbc0452d0fc3fa0fd1f14b5ce1f1b94d1d39804c02523a75b3c4) and [private swap](https://testnet-explorer.rayls.com/tx/0x701de7f896aa06701ae63707ef1ed9d8aded9b2993f29adbd368be171b06fc59).
+- `testnet-rpc-check.txt` records one read-only `eth_chainId` call to the public testnet RPC: it returned 0x6f5337, which is 7295799.
 - These checks read code. They say nothing about what is deployed on the live network.
