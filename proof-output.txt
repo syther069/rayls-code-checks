@@ -1,0 +1,45 @@
+date (UTC): 2026-11-29 16:03:10
+axyl commit: d640af279ed0a1e53422f040aee1a4efbacdf428
+sovereign-cli commit: c356f9211b168c643d8f25d26df709af7dc4dd92
+
+[1] genesis is created with base fee 0 (gasless)
+243:rayls genesis --datadir "$$DD" --chain-id "$$RL_CHAIN_ID" --base-fee 0 --min-base-fee 0 --dev-funded-account "$$RL_DEV_FUNDED_ACCOUNT" --max-header-delay-ms 1000 --min-header-delay-ms 500 --epoch-duration-in-secs 60
+
+[2] testnet preset chain ID 7295799
+133:		ChainID:  7295799,
+
+[3] no-hub mode: HUB_ENABLED=false, public chain is the only path
+77:	if !strings.Contains(s, "HUB_ENABLED=false") {
+78:		t.Errorf("no-hub: expected HUB_ENABLED=false on contracts service")
+97:	if !strings.Contains(s, "PUBLIC_CHAIN_ENABLED=true") {
+98:		t.Errorf("no-hub: expected PUBLIC_CHAIN_ENABLED=true (the PC is the only interconnection path)")
+144:	if !strings.Contains(s, "HUB_ENABLED=false") {
+145:		t.Errorf("no-hub lean: expected HUB_ENABLED=false on contracts service")
+
+[4] node refuses mainnet/testnet chain IDs for custom subnets (docs)
+38:| `chain_id` must not be mainnet (72957) or testnet (7295799) | node refuses to start; those networks always run their baked-in schedule via `--network` (section 4) |
+
+[5] chain IDs in code
+39:    /// Mainnet is `72957`, testnet `7295799`, devnet `503` and local `487`.
+45:            Self::Mainnet => 72957,
+46:            Self::Testnet => 7295799,
+59:        assert_eq!(RaylsNetwork::Mainnet.chain_id(), 72957);
+
+[6] audits README table (3 Halborn reports)
+9:| [Consensus Protocol](./halborn-2026-03-consensus-protoco
+10:| [Network Node](./halborn-2026-03-network-node.pdf) | Ne
+11:| [Smart Contracts](./halborn-2026-03-smart-contracts.pdf
+5 (1 critical, 3 medium, 1 low)
+22 (1 critical, 2 high, 7 medium, 6 low, 6 informational)
+15 (1 critical, 2 high, 7 medium, 2 low, 3 informational)
+ solved 
+20 solved, 2 low risk-accepted 
+14 solved, 1 medium risk-accepted 
+All findings solved
+totals: findings=42 solved=39 risk-accepted=3
+
+[7] README: throughput target and licence
+31:The protocol targets 10,000+ TPS
+161:Business Source License 1.1 (BUSL-1.1)
+161:four years after each version's first public release
+161:Apache License, Version 2.0
