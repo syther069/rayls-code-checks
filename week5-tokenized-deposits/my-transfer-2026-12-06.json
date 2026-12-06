@@ -1,0 +1,45 @@
+{
+  "checkedAtUTC": "2026-12-06T13:35Z",
+  "sentBy": "the author, from the Enygma Public testnet wallet at enygma-testnet.rayls.com",
+  "hash": "0xbc7d5d5d3b3bb9f05baa25237c536ce831e28d40c9255978c5e38a1422c52169",
+  "url": "https://testnet-explorer.rayls.com/tx/0xbc7d5d5d3b3bb9f05baa25237c536ce831e28d40c9255978c5e38a1422c52169",
+  "chainId": 7295799,
+  "network": "Rayls Public Chain testnet (per docs.rayls.com/docs/try-enygma-public-on-testnet)",
+  "block": 27220976,
+  "blockTimestamp": 1796564013,
+  "blockTimeUTC": "2026-12-06T13:33:33Z",
+  "status": "success",
+  "submittedBy": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 via EnygmaRelay 0x57029f958917C80Db8cce0ab02d380fE9778B6c3, method forward",
+  "gasUsed": 238182,
+  "effectiveGasPriceWei": 48000000000,
+  "networkFeeUSDr": 0.011432736,
+  "tokenTransfers": [
+    {
+      "from": "0x1F147D0Bba27d8b321636DE8D4Dc5CEd67a72766 (author's wallet)",
+      "to": "RlsGasForwarder 0xEb3AA5e1E20E29c73148909D8582A41A32D68046",
+      "amount": "19.32 RLS"
+    },
+    {
+      "from": "0x1F147D0Bba27d8b321636DE8D4Dc5CEd67a72766 (author's wallet)",
+      "to": "0x75A21D917244201883fcf6D31D9faC70bB48Cd04",
+      "amount": "9 USDr"
+    },
+    {
+      "from": "RlsGasForwarder",
+      "to": "0xa5f0C684EB49866a9f62f901Cd85f98a19DA0Ac8 (relayer)",
+      "amount": "9.967584 RLS"
+    },
+    {
+      "from": "RlsGasForwarder",
+      "to": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+      "amount": "1.4951376 RLS"
+    },
+    {
+      "from": "RlsGasForwarder",
+      "to": "0x1F147D0Bba27d8b321636DE8D4Dc5CEd67a72766 (author's wallet, refund)",
+      "amount": "7.8572784 RLS"
+    }
+  ],
+  "walletNetGasRLS": 11.4627216,
+  "note": "Testnet tokens have no value. Normal (not shielded) transfer."
+}

@@ -22,6 +22,10 @@ Check the end blocks yourself:
 - https://testnet-explorer.rayls.com/block/27200608
 - https://testnet-explorer.rayls.com/block/27201607
 
+## My own transfer (`my-transfer-2026-12-06.json`)
+
+I sent 9 USDr from my Enygma testnet wallet: [0xbc7d…2169](https://testnet-explorer.rayls.com/tx/0xbc7d5d5d3b3bb9f05baa25237c536ce831e28d40c9255978c5e38a1422c52169), block 27,220,976, 6 Dec 2026 13:33:33 UTC, success. The Enygma relayer submitted it and paid the network fee of 0.011432736 USDr (238,182 gas at 48 gwei). My wallet paid 11.4627216 RLS for gas through the RlsGasForwarder (19.32 RLS in, 7.8572784 RLS back).
+
 ## Second check: one token transfer and the gas ceiling (`tx-and-gas-ceiling-2026-12-06.json`)
 
 - A public USDr transfer on Rayls Testnet (not mine): [0xb78f…4290](https://testnet-explorer.rayls.com/tx/0xb78f3f4756a5b8e180021dd6f80007bc8b7fe689d2e0b566a5c90bf9ce614290), block 27,203,794, 6 Dec 2026 10:56:36 UTC. 0.01 USDr moved, 30,620 gas used, fee 0.00146976 USDr, status success.
