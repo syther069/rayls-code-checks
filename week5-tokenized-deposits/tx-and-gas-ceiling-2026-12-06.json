@@ -1,0 +1,33 @@
+{
+  "runAtUTC": "2026-12-06T13:25Z",
+  "source": "read-only JSON-RPC (eth_getTransactionReceipt, eth_getBlockByNumber) and Blockscout API on https://testnet-explorer.rayls.com",
+  "transaction": {
+    "hash": "0xb78f3f4756a5b8e180021dd6f80007bc8b7fe689d2e0b566a5c90bf9ce614290",
+    "url": "https://testnet-explorer.rayls.com/tx/0xb78f3f4756a5b8e180021dd6f80007bc8b7fe689d2e0b566a5c90bf9ce614290",
+    "block": 27203794,
+    "blockTimestamp": 1796554596,
+    "blockTimeUTC": "2026-12-06T10:56:36Z",
+    "status": "success",
+    "token": "USDr (USD Rayls), contract 0x0000000000000000000000000000000000000400, 18 decimals",
+    "amount": "0.01 USDr",
+    "from": "0x15d1f54d4A361b8A6257029A34Aa8968a512428E",
+    "to": "0x1111111111111111111111111111111111111111",
+    "gasUsed": 30620,
+    "effectiveGasPriceWei": 48000000000,
+    "feeWei": 1469760000000000,
+    "feeUSDr": 0.00146976,
+    "note": "Not my transaction. A public USDr transfer I looked up and checked."
+  },
+  "gasLimitCheck": {
+    "blocksChecked": "27,200,608 to 27,201,607 (1,000 blocks)",
+    "gasLimitPerBlock": [
+      500000000
+    ],
+    "ceilingTransfersLikeThisPerBlock": 16329,
+    "ceilingPlainTransfersPerBlock": 23809,
+    "avgBlockSec": 0.5485,
+    "ceilingTransfersLikeThisPerSecond": 29768,
+    "ceilingPlainTransfersPerSecond": 43404,
+    "note": "Arithmetic ceiling from the gas limit only, not a throughput test. Real throughput also depends on execution, networking and load. Testnet, not mainnet."
+  }
+}
