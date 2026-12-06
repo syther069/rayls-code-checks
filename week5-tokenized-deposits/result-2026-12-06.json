@@ -1,0 +1,21 @@
+{
+  "runAtUTC": "2026-12-06T10:36:41.954Z",
+  "rpc": "https://testnet-rpc.rayls.com/",
+  "ranFrom": "browser console on https://testnet-explorer.rayls.com",
+  "chainId": 7295799,
+  "chainIdHex": "0x6f5337",
+  "first": 27200608,
+  "last": 27201607,
+  "count": 1000,
+  "firstTimestamp": 1796552849,
+  "lastTimestamp": 1796553397,
+  "spanSec": 548,
+  "avgBlockSec": 0.5485,
+  "maxGapSec": 1,
+  "gaps1s": 548,
+  "gaps0s": 451,
+  "txTotal": 0,
+  "blocksWithTx": 0,
+  "baseFeesWei": [48000000000],
+  "note": "Timestamps are whole seconds, so a 0 s gap means two blocks in the same second. No transactions landed in this window, so this measures block cadence, not throughput. Testnet, not mainnet."
+}

@@ -1,0 +1,33 @@
+# Week 5 check: 1,000 blocks on the Rayls testnet
+
+Goes with the Medium post "Which blockchains do financial institutions use for tokenized deposits?"
+
+## What I ran
+
+`block-sample.js`, pasted into the browser console on https://testnet-explorer.rayls.com on 6 December 2026 at 10:36 UTC. It makes read-only JSON-RPC calls to `https://testnet-rpc.rayls.com/` (`eth_chainId`, `eth_blockNumber`, `eth_getBlockByNumber`). It sends no transactions.
+
+## What came back (`result-2026-12-06.json`)
+
+| Measure | Result |
+|---|---|
+| Chain ID | 7295799 (0x6f5337), the Rayls testnet |
+| Blocks read | 1,000 (27,200,608 to 27,201,607) |
+| Time from first to last block | 548 seconds |
+| Average time per block | 0.55 seconds |
+| Longest gap between blocks | 1 second |
+| Base fee | 48 gwei in all 1,000 blocks |
+| Transactions in the window | 0 |
+
+Check the end blocks yourself:
+- https://testnet-explorer.rayls.com/block/27200608
+- https://testnet-explorer.rayls.com/block/27201607
+
+## Limits
+
+- Testnet, not mainnet.
+- No transactions landed in this window, so this shows how steadily blocks are made, not how much the chain can carry.
+- Block timestamps are whole seconds, so single gaps under one second cannot be measured; the average comes from 1,000 blocks over 548 seconds.
+
+## Images
+
+`images/` holds the six charts used in the post, made by me, not by Rayls.

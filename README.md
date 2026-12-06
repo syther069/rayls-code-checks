@@ -1,5 +1,9 @@
 # Rayls code checks
 
+**Week 5 (6 Dec 2026):** a 1,000-block read of the Rayls testnet for the post "Which blockchains do financial institutions use for tokenized deposits?". See [week5-tokenized-deposits](week5-tokenized-deposits/).
+
+## Week 4
+
 Seven checks behind the post "What is a private EVM blockchain, and who offers one?".
 Each check reads a public Rayls repository at a pinned commit. No funds, wallets or keys are involved.
 
