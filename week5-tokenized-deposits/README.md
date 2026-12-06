@@ -15,7 +15,7 @@ Goes with the Medium post "Which blockchains do financial institutions use for t
 | Time from first to last block | 548 seconds |
 | Average time per block | 0.55 seconds |
 | Longest gap between blocks | 1 second |
-| Base fee | 48 gwei in all 1,000 blocks |
+| Base fee | 48 gwei (0.000000048 USDr per gas) in all 1,000 blocks, as the explorer shows it |
 | Transactions in the window | 0 |
 
 Check the end blocks yourself:
