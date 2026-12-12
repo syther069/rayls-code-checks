@@ -1,0 +1,33 @@
+{
+  "checkedAt": "2026-12-12, Rayls Public Chain testnet (chain ID 7295799), public RPC",
+  "contracts": {
+    "0x57029f958917c80db8cce0ab02d380fe9778b6c3": "EnygmaRelay (verified on testnet explorer)",
+    "0x9c5ad5e5ea5b5910e7fd1e1cc7b70ce0e4bf06c2": "SharedVaultProxy (verified)",
+    "0xeb3aa5e1e20e29c73148909d8582a41a32d68046": "RlsGasForwarder (verified)",
+    "0x0000000000000000000000000000000000000400": "USDr, 18 decimals",
+    "0x07e17e17e17e17e17e17e17e17e17e17e17e17ea": "RLS, 18 decimals"
+  },
+  "shield": {
+    "hash": "0x2cb5200b72783ff1e834c1fa3af5658c32258c9f7ade8451f059f7b10915fe38",
+    "block": 28169572, "time": "2026-12-12T13:57:32Z", "sentBy": "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8 (relayer)",
+    "gasUsed": 1959265,
+    "publicUsdrMovement": "4.9775 USDr from 0x6bd13b908b0104a01fcf5d3d5f13b998ad6f29f3 into the SharedVault, plus a 0.01244375 USDr fee",
+    "readableByOutsider": ["user wallet address", "token", "amount shielded"]
+  },
+  "shieldedPayment": {
+    "hash": "0x2e50bdefbb77d61746ca0afcaa2060d1455f69388db107003c32c3fca4744822",
+    "block": 28169690, "time": "2026-12-12T13:58:37Z", "sentBy": "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8 (relayer)",
+    "gasUsed": 2101717,
+    "publicUsdrMovement": "none: zero USDr Transfer events",
+    "otherEvents": "2 nullifiers, 3 new commitments, 3 encrypted notes (1,344 bytes each), relayer fee of 154.56 RLS paid from the vault",
+    "readableByOutsider": ["that a shielded payment happened", "relayer", "fee", "nullifiers and commitments"],
+    "notReadable": ["sender", "receiver", "USDr amount"]
+  },
+  "unshield": {
+    "hash": "0x701ad20ce60f4c56140fe8c9046c3496f2a19b832a5727c0b371e10b70518b36",
+    "block": 28169817, "time": "2026-12-12T13:59:46Z", "sentBy": "0xa5f0c684eb49866a9f62f901cd85f98a19da0ac8 (relayer)",
+    "gasUsed": 1263011,
+    "publicUsdrMovement": "2.4887 USDr from the SharedVault to 0xd11a2b7795215bbd33986a0fd5bfa80fd11a4356, plus a 0.00622175 USDr fee",
+    "readableByOutsider": ["receiving wallet address", "token", "amount unshielded"]
+  }
+}

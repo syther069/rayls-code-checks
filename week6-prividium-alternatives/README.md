@@ -33,10 +33,21 @@ Full article: MEDIUM-LINK
 
 ## Own check
 
-Testnet check of what an outsider can read on the Rayls Public Chain: added after the transactions are made.
+On 12 Dec 2026 I made three Enygma Public transactions on the Rayls Public Chain testnet from fresh accounts, then read them over the public RPC with `check/outsider-view.js`. Decoded output: `check/result-2026-12-12.json`.
+
+| | Shield | Shielded payment | Unshield |
+|---|---|---|---|
+| Tx | [0x2cb5…fe38](https://testnet-explorer.rayls.com/tx/0x2cb5200b72783ff1e834c1fa3af5658c32258c9f7ade8451f059f7b10915fe38) | [0x2e50…4822](https://testnet-explorer.rayls.com/tx/0x2e50bdefbb77d61746ca0afcaa2060d1455f69388db107003c32c3fca4744822) | [0x701a…8b36](https://testnet-explorer.rayls.com/tx/0x701ad20ce60f4c56140fe8c9046c3496f2a19b832a5727c0b371e10b70518b36) |
+| Sent on-chain by | Enygma relayer | Enygma relayer | Enygma relayer |
+| Wallet visible | Yes (sender) | No | Yes (receiver) |
+| USDr amount visible | 4.9775 into the vault | No USDr transfer event | 2.4887 out of the vault |
+| Other data | Fee | 2 nullifiers, 3 commitments, 3 encrypted notes, 154.56 RLS fee | Fee |
+| Gas used | 1,959,265 | 2,101,717 | 1,263,011 |
+
+Finding: the shielded payment carried no USDr transfer and no wallet address. Shielding and unshielding show wallet and amount, which matches [docs.rayls.com](https://docs.rayls.com/docs/enygma-public-who-sees-what?utm_source=github&utm_medium=community&utm_campaign=the_rail). Enygma Public is a testnet pilot with test tokens that have no value.
 
 ## Images
 
-All in `images/`: hero, comparison table, who-sees-what matrix, status ledger, decision guide.
+All in `images/`: hero, comparison table, who-sees-what matrix, status ledger, decision guide, own testnet check.
 
 Not financial or legal advice. Descriptions of each product come from its own documentation.
