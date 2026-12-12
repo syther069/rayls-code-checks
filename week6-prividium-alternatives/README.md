@@ -4,7 +4,7 @@ The main alternatives to ZKsync Prividium are Polygon CDK Enterprise, Linea Ente
 
 Facts checked against each project's own documentation on 12 December 2026. Vendor performance numbers are labelled as claims.
 
-Full article: MEDIUM-LINK
+Full article: [Medium](https://medium.com/@syther257/what-are-the-alternatives-to-zksync-prividium-711796f2fede)
 
 ## Comparison
 
