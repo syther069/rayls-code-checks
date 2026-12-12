@@ -2,7 +2,7 @@
 
 The main alternatives to ZKsync Prividium are Polygon CDK Enterprise, Linea Enterprise, Canton Network, a permissioned Hyperledger Besu network, and Rayls. Polygon CDK and Linea Enterprise are the closest matches, because they also keep data with the institution and prove the chain to Ethereum.
 
-Facts checked against each project's own documentation on 13 December 2026. Vendor performance numbers are labelled as claims.
+Facts checked against each project's own documentation on 12 December 2026. Vendor performance numbers are labelled as claims.
 
 Full article: MEDIUM-LINK
 
