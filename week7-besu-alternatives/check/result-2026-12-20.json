@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-20T12:40:17Z",
+  "Ethereum (publicnode)": {"url": "https://ethereum-rpc.publicnode.com", "chainId": 1, "client": "reth/v2.12.1-749867f/x86_64-unknown-linux-gnu"},
+  "Linea": {"url": "https://rpc.linea.build", "chainId": 59144, "client": "Geth/v1.17.4-stable-36a7dc72/linux-amd64/go1.26.5"},
+  "ZKsync Era": {"url": "https://mainnet.era.zksync.io", "chainId": 324, "client": "zkSync/v2.0"},
+  "Rayls Mainnet": {"url": "https://mainnet-rpc.rayls.com/", "chainId": 72957, "client": "1.5.3 (6611b476d571e09b10b7e580a82e218cd68696b0)"},
+  "Rayls Public Chain testnet": {"url": "https://testnet-rpc.rayls.com/", "chainId": 7295799, "client": "1.6.0 (5e14566956f027d451ab6f2a8b254e21008bc453)"}
+}
