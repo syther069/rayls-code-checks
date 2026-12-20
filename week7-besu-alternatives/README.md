@@ -1,6 +1,6 @@
 # What are the alternatives to Hyperledger Besu for banks?
 
-The main alternatives to Hyperledger Besu for banks are ZKsync Prividium, Canton Network, Hyperledger Fabric and R3 Corda, plus newer EVM stacks such as Polygon CDK Besu, Linea Enterprise and Rayls. Most of the newer EVM options keep Besu somewhere inside, so for a bank the real choice is often what to add around Besu, not only what to replace it with.
+The main alternatives to Hyperledger Besu for banks are ZKsync Prividium, Canton Network, Hyperledger Fabric and R3 Corda, plus newer EVM stacks such as Polygon CDK Besu, Linea Enterprise and Rayls. Polygon CDK Besu, Linea Enterprise and Rayls still run or recommend Besu for part of the system, so for a bank the real choice is often what to add around Besu.
 
 Facts checked against each project's own documentation on 20 December 2026. Full article: MEDIUM-LINK
 
