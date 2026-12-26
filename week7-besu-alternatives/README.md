@@ -9,7 +9,7 @@ Facts checked against each project's own documentation on 20 December 2026. Full
 | Group | Options | What changes |
 |---|---|---|
 | Keep Besu, change who runs it | [Kaleido](https://www.kaleido.io/product/permissioned-chains), [Oracle OBP EE for Besu](https://docs.oracle.com/en/database/other-databases/blockchain-enterprise/26.2/besuobpee/overview.html) | Operations |
-| Keep Besu inside, add a layer | [Polygon CDK Besu](https://docs.polygon.technology/chain-development/cdk/get-started/overview), [Linea Enterprise / Lineth](https://www.lfdecentralizedtrust.org/blog/announcing-lineth-a-production-grade-zk-rollup-stack-joins-linux-foundation-decentralized-trust), [Rayls](https://docs.rayls.com/docs/private-network-hub?utm_source=github&utm_medium=community&utm_campaign=the_rail) | Interop, ZK proofs, or private bank-to-bank transfers with an auditor |
+| Keep Besu inside, add a layer | [Polygon CDK Besu](https://docs.polygon.technology/chain-development/cdk/get-started/overview), [Linea Enterprise / Lineth](https://www.lfdecentralizedtrust.org/blog/announcing-lineth-a-production-grade-zk-rollup-stack-joins-linux-foundation-decentralized-trust), [Rayls](https://docs.rayls.com/docs/private-network-hub?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=syther257) | Interop, ZK proofs, or private bank-to-bank transfers with an auditor |
 | Replace Besu | [ZKsync Prividium](https://docs.prividium.com/), [Canton](https://docs.canton.network/overview/learn/privacy-model), Fabric, Corda | The whole stack |
 
 ## What Besu removed for private networks
