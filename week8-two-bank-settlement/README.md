@@ -25,7 +25,7 @@ All of this matched the table in [PLAN.md](PLAN.md), which was pushed before the
 ## What it doesn't prove
 
 - It ran on a local Hardhat chain (chain ID 1337) with proving keys I generated. It didn't touch a Rayls network: not Rayls Mainnet (chain ID 72957), not the testnet (7295799).
-- Way 2 uses the plain ERC-20 vault in the open code. Rayls' [private DvP docs](https://docs.rayls.com/docs/enygma-private-dvp?utm_source=github&utm_medium=community&utm_campaign=the_rail) describe deposits of Enygma tokens, whose amount stays hidden. I tested the open code, not that product.
+- Way 2 uses the plain ERC-20 vault in the open code. Rayls' [private DvP docs](https://docs.rayls.com/docs/enygma-private-dvp?utm_source=github&utm_medium=community&utm_campaign=the_rail&utm_content=syther257) describe deposits of Enygma tokens, whose amount stays hidden. I tested the open code, not that product.
 - Way 1 uses two plain transfers, not an atomic swap contract. The balance is public either way.
 - It tests what one counterparty can read. It doesn't test timing, network traffic or a supervisor's access.
 
