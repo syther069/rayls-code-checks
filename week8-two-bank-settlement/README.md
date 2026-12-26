@@ -2,6 +2,8 @@
 
 Two banks can settle tokenized assets on-chain without revealing their balances by swapping both legs in one atomic transaction, where each bank proves it can pay but shows only the trade. As of December 2026 the main designs are zero-knowledge notes (Rayls Enygma), need-to-know contracts (Canton Network), encrypted balances (Zama's ERC-7984 tokens, and Solana once its confidential cash leg is deployed) and separate bank ledgers joined by proofs (EthSystems' reference design).
 
+Full article: [Medium](https://medium.com/@syther257/how-can-two-banks-settle-tokenized-assets-on-chain-without-revealing-their-balances-to-each-other-29a4dce1ecb8).
+
 This folder holds the test behind that answer: one bond trade, settled three ways, and what Bank B could work out about Bank A's balance.
 
 ## Result
