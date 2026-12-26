@@ -1,0 +1,182 @@
+{
+  "network": "Ethereum Sepolia, chain ID 11155111",
+  "run_utc": "2026-12-26T13:50:20.670Z",
+  "wrap": {
+    "tx": "0x60ac6212c2076b3491f8a660a430a7a2632d8995e649c3608093b2bbc0bfdb6d",
+    "block": 10932729,
+    "time": "2026-05-27T10:45:36.000Z",
+    "success": true,
+    "public_amounts": [
+      {
+        "token": "0x93c931278a2aad1916783f952f94276ea5111442",
+        "from": "buyer",
+        "to": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "raw": "0"
+      }
+    ],
+    "encrypted_transfers": [
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "from": "0x0000000000000000000000000000000000000000",
+        "to": "buyer",
+        "handle": "0x14860000fa5585804ab5cf24c09ebf19cf37d95462ff0000000000aa36a70500"
+      }
+    ],
+    "decrypt_access": [
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "buyer",
+        "handle": "0x8c75824f7701ca0ef4288a379de51ee2ef00354453ff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "buyer",
+        "handle": "0x14860000fa5585804ab5cf24c09ebf19cf37d95462ff0000000000aa36a70500",
+        "what": "amount moved"
+      }
+    ],
+    "requested_raw": "1000",
+    "rate": "1000000000000"
+  },
+  "modeA": {
+    "tx": "0x56c1c9a37f126a8784b2e009e9795ea9b0a47f41fa4f1ae56466919c1805448b",
+    "block": 10932924,
+    "time": "2026-05-27T11:24:36.000Z",
+    "success": true,
+    "public_amounts": [
+      {
+        "token": "0x23dca9f3e170dc02caebafaf41e6b39fff275eb1",
+        "from": "seller",
+        "to": "buyer",
+        "raw": "10"
+      }
+    ],
+    "encrypted_transfers": [
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "from": "buyer",
+        "to": "seller",
+        "handle": "0x08b7543083c81637c8e70ff6daf9788330915dabb2ff0000000000aa36a70500"
+      }
+    ],
+    "decrypt_access": [
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "buyer",
+        "handle": "0x040d19182550ce51b270ba9b4e42be48477545202fff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "seller",
+        "handle": "0x7aead0e4d901ea6b59ec4742aff91d116a448bf18fff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "buyer",
+        "handle": "0x08b7543083c81637c8e70ff6daf9788330915dabb2ff0000000000aa36a70500",
+        "what": "amount moved"
+      },
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "seller",
+        "handle": "0x08b7543083c81637c8e70ff6daf9788330915dabb2ff0000000000aa36a70500",
+        "what": "amount moved"
+      }
+    ]
+  },
+  "modeB": {
+    "tx": "0x982b20321746e20b552bbbf509956e7782377d8864c9255cdcecbe63c20cae2d",
+    "block": 10933001,
+    "time": "2026-05-27T11:40:00.000Z",
+    "success": true,
+    "public_amounts": [],
+    "encrypted_transfers": [
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "from": "buyer",
+        "to": "seller",
+        "handle": "0x929a8bab71bda65e4719c5d88149158b60aba829f5ff0000000000aa36a70500"
+      },
+      {
+        "token": "0xcb0fe33d6354fe3d01a1da4cfc51eccc92df5acd",
+        "from": "seller",
+        "to": "buyer",
+        "handle": "0x2146af6fac25dfdc42f3da7db3be81e21354a7575fff0000000000aa36a70500"
+      }
+    ],
+    "decrypt_access": [
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "buyer",
+        "handle": "0x86d5f03f4b1888810c7bacfe95f59336b25a9cc2b0ff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "seller",
+        "handle": "0x18d01c18ab52eef06a7af18167b20981e11025eb55ff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "buyer",
+        "handle": "0x929a8bab71bda65e4719c5d88149158b60aba829f5ff0000000000aa36a70500",
+        "what": "amount moved"
+      },
+      {
+        "token": "0xfce5c7069c5525ef6c8c2b2e35a745ba20a2f7cc",
+        "given_to": "seller",
+        "handle": "0x929a8bab71bda65e4719c5d88149158b60aba829f5ff0000000000aa36a70500",
+        "what": "amount moved"
+      },
+      {
+        "token": "0xcb0fe33d6354fe3d01a1da4cfc51eccc92df5acd",
+        "given_to": "seller",
+        "handle": "0x558d32bc96be651f9760cd9076790cd28420e01399ff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xcb0fe33d6354fe3d01a1da4cfc51eccc92df5acd",
+        "given_to": "buyer",
+        "handle": "0x125fa080c644ff30416afaf4cc75b3948a5a09e517ff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xcb0fe33d6354fe3d01a1da4cfc51eccc92df5acd",
+        "given_to": "seller",
+        "handle": "0x2146af6fac25dfdc42f3da7db3be81e21354a7575fff0000000000aa36a70500",
+        "what": "amount moved"
+      },
+      {
+        "token": "0xcb0fe33d6354fe3d01a1da4cfc51eccc92df5acd",
+        "given_to": "buyer",
+        "handle": "0x2146af6fac25dfdc42f3da7db3be81e21354a7575fff0000000000aa36a70500",
+        "what": "amount moved"
+      },
+      {
+        "token": "0xcb0fe33d6354fe3d01a1da4cfc51eccc92df5acd",
+        "given_to": "0xf0a95fc6b2937c53a81771a6ae611c14684ccf36",
+        "handle": "0x558d32bc96be651f9760cd9076790cd28420e01399ff0000000000aa36a70500",
+        "what": "a balance"
+      },
+      {
+        "token": "0xcb0fe33d6354fe3d01a1da4cfc51eccc92df5acd",
+        "given_to": "0xf0a95fc6b2937c53a81771a6ae611c14684ccf36",
+        "handle": "0x125fa080c644ff30416afaf4cc75b3948a5a09e517ff0000000000aa36a70500",
+        "what": "a balance"
+      }
+    ]
+  },
+  "buyer_cash_inflows": [
+    "0x60ac6212c2076b3491f8a660a430a7a2632d8995e649c3608093b2bbc0bfdb6d"
+  ],
+  "latest_balance_handles": {
+    "cash_buyer": "0x86d5f03f4b1888810c7bacfe95f59336b25a9cc2b0ff0000000000aa36a70500",
+    "cash_seller": "0x18d01c18ab52eef06a7af18167b20981e11025eb55ff0000000000aa36a70500",
+    "asset_buyer": "0x125fa080c644ff30416afaf4cc75b3948a5a09e517ff0000000000aa36a70500",
+    "asset_seller": "0x558d32bc96be651f9760cd9076790cd28420e01399ff0000000000aa36a70500"
+  }
+}

@@ -22,6 +22,17 @@ Bank A holds 5,000 of tokenized cash, pays 300 for one bond, and has 4,700 left.
 
 All of this matched the table in [PLAN.md](PLAN.md), which was pushed before the first run (commit `8328ad1`).
 
+## Second check: Zama's two published test trades
+
+Read-only, Ethereum Sepolia, 26 December 2026. Zama [links two test DvP trades](https://www.zama.org/post/cmtat-confidential-launches-on-the-zama-protocol) from its site and calls them a proof of concept. They use mock tokens.
+
+- **Access list:** in both trades, buyer and seller were each given access to the amount that moved and to their own balance. Neither was given the other's balance.
+- **Mode A:** the asset amount is public (raw 10, 1 decimal, so 1.0 token). The cash amount is encrypted.
+- **Mode B:** no amount is public. A third address, `0xf0a95fc6b2937c53a81771a6ae611c14684ccf36`, was also given both asset balances. The chain doesn't say whose it is.
+- **The door:** the buyer's only cash inflow before the trades is one public wrap. It asked for 1,000 raw units of an 18-decimal token, less than one unit of the 6-decimal wrapper, so it rounded down to 0. The call also starts from an empty balance. My inference is that the buyer's hidden cash balance was 0 and both cash legs moved 0. I can't decrypt the values to confirm it.
+
+This is a demo with mock tokens, not a flaw in the encryption. I ran the code in a browser console, because my machine can't reach that RPC. The JSON holds that output.
+
 ## What it doesn't prove
 
 - It ran on a local Hardhat chain (chain ID 1337) with proving keys I generated. It didn't touch a Rayls network: not Rayls Mainnet (chain ID 72957), not the testnet (7295799).
@@ -34,6 +45,7 @@ All of this matched the table in [PLAN.md](PLAN.md), which was pushed before the
 - [`PLAN.md`](PLAN.md): the plan and expected results, pushed first
 - [`check/two_banks_balance_test.go`](check/two_banks_balance_test.go): the test
 - [`result-2026-12-24.json`](result-2026-12-24.json): raw result of the run on a fresh chain
+- [`check/zama-dvp-access.js`](check/zama-dvp-access.js) and [`zama-dvp-access-2026-12-26.json`](zama-dvp-access-2026-12-26.json): the Zama check and its raw result
 - [`logs/`](logs): that run, and Rayls' own DvP tests, unchanged, on the same chain
 - [`images/`](images): charts used in the article
 
