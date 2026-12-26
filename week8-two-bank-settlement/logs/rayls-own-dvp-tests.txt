@@ -1,0 +1,79 @@
+=== RUN   TestV2Erc20OnChain_PrivateMint
+    01_v2_erc20_private_mint_test.go:117: Step 1 — Alice pk_spend: 14069688827562148750563075290474740920411007726505975551038657417871807131719
+    01_v2_erc20_private_mint_test.go:141: Step 2 — commitment:  21606686991172201908134581027522727590590651728208242591343521289411963283773
+    01_v2_erc20_private_mint_test.go:142: Step 2 — cipherText:  6946238070067645180705082583451282096604698970976117878906839008987808186421
+    01_v2_erc20_private_mint_test.go:163: Step 3 — mint-only vault 0x7ee64336e40e2517766E0A6CEaAAA87Ce9CC0185 registered as vault 4, closed to deposits
+    01_v2_erc20_private_mint_test.go:172: Step 3 — privateMint mined (block 232, gas 1257271)
+    01_v2_erc20_private_mint_test.go:183:   PrivateMint event: vaultId=4 commitment=21606686991172201908134581027522727590590651728208242591343521289411963283773 cipherText=6946238070067645180705082583451282096604698970976117878906839008987808186421
+    01_v2_erc20_private_mint_test.go:232: Step 4 — Alice confirmed: note is hers, commitment=21606686991172201908134581027522727590590651728208242591343521289411963283773 salt=6521227530311196390104935557991405889170761962774772480940342730708553571638 amount=100
+    01_v2_erc20_private_mint_test.go:234: Step 4 — Note is spend-ready as WtSaltsIn=6521227530311196390104935557991405889170761962774772480940342730708553571638 WtValuesIn=100
+    01_v2_erc20_private_mint_test.go:246: Step 5 — a second mint of the same proof was refused: CommitmentAlreadyMinted
+--- PASS: TestV2Erc20OnChain_PrivateMint (0.13s)
+=== RUN   TestV2DvP
+    03_v2_dvp_test.go:153: Step 1 — Alice deposited 30 USDT (commitment 6543748032773757200708087045316859267533763440300948918037196017991882731208)
+    03_v2_dvp_test.go:201: Step 2 — Bob deposited ticket tokenId=42 (commitment 3256379434125684323802035546621014697396098771621354236232412364644230471417)
+    03_v2_dvp_test.go:204: loadVaultMerkleTree: vault 0x5A780f9b73386967aA4D8dd48e53eEB8C9786a58 is on tree 0, which holds 1 leaves
+    03_v2_dvp_test.go:205: loadVaultMerkleTree: vault 0xCc2e25D13b8bb0D9Cdd1D57f466Eda1D67c20B11 is on tree 0, which holds 1 leaves
+    03_v2_dvp_test.go:215: ERC20 Merkle root: 1773009312206557498888755728789214963571716363168107750294963178363641377695
+    03_v2_dvp_test.go:216: NFT  Merkle root:  17771698348141447760121920934087247947619854867639639112212964613552421607546
+    03_v2_dvp_test.go:246: Step 3 — DvPInitiator proof generated
+    03_v2_dvp_test.go:247:   COMMIT_B  (Bob gets 30 USDT):          9812551880260153774203443852084452504562808437011341400640106262834127104713
+    03_v2_dvp_test.go:248:   COMMIT_A  (Alice gets ticket tokenId=42): 18923407616323470034408896568670372803379431119231894635786773195429900711490
+    03_v2_dvp_test.go:249:   REVERT_COMMIT_A:                        3218126058521896515144502802767593588747343710688293944606416553423329079990
+    03_v2_dvp_test.go:281: Step 4 — Bob decrypted: tokenId=0 amount=30 (Alice's USDT)
+    03_v2_dvp_test.go:291: Step 4 — COMMIT_B verified (Bob receives 30 USDT)
+    03_v2_dvp_test.go:301: Step 4 — COMMIT_A verified (Alice receives ticket tokenId=42)
+    03_v2_dvp_test.go:333: Step 5 — DvPDestination proof generated
+    03_v2_dvp_test.go:334:   statement: [9812551880260153774203443852084452504562808437011341400640106262834127104713 0 17771698348141447760121920934087247947619854867639639112212964613552421607546 19307176963098517009651997860680958546132048693092634084270876617364145074434 18923407616323470034408896568670372803379431119231894635786773195429900711490 516486618379179207112687378234228168345538554456 1798094896 1 1165663245879939601188282769593498409758777019153]
+    03_v2_dvp_test.go:336: === DvP COMPLETE: Alice delivers 30 USDT → Bob | Bob delivers ticket (tokenId=42) → Alice ===
+--- PASS: TestV2DvP (0.50s)
+=== RUN   TestV2DvP_DirectClosedSwap
+=== RUN   TestV2DvP_DirectClosedSwap/exchange:_late_leg_after_timeout_is_rejected
+    19_v2_dvp_direct_closed_swap_test.go:244: loadVaultMerkleTree: vault 0x5A780f9b73386967aA4D8dd48e53eEB8C9786a58 is on tree 0, which holds 3 leaves
+    19_v2_dvp_direct_closed_swap_test.go:247: Hardhat time advanced by 1020s and a new block mined
+    19_v2_dvp_direct_closed_swap_test.go:256: late exchange leg rejected with SwapClosed; Bob's note untouched
+=== RUN   TestV2DvP_DirectClosedSwap/exchange:_normal_settlement_still_works
+    19_v2_dvp_direct_closed_swap_test.go:261: loadVaultMerkleTree: vault 0x5A780f9b73386967aA4D8dd48e53eEB8C9786a58 is on tree 0, which holds 6 leaves
+    19_v2_dvp_direct_closed_swap_test.go:274: exchange settled; resubmission rejected
+=== RUN   TestV2DvP_DirectClosedSwap/dvp:_late_destination_leg_after_timeout_is_rejected
+    19_v2_dvp_direct_closed_swap_test.go:279: Alice deposited 50 USDT — commitment: 11197867423893914524088430630960426727038306798804824921936041518977750949486
+    19_v2_dvp_direct_closed_swap_test.go:279: Bob deposited ticket tokenId=894350819 — commitment: 20227255511301877230800381716333664951714217082871900415684037426347309585785
+    19_v2_dvp_direct_closed_swap_test.go:279: loadVaultMerkleTree: vault 0x5A780f9b73386967aA4D8dd48e53eEB8C9786a58 is on tree 0, which holds 9 leaves
+    19_v2_dvp_direct_closed_swap_test.go:279: loadVaultMerkleTree: vault 0xCc2e25D13b8bb0D9Cdd1D57f466Eda1D67c20B11 is on tree 0, which holds 2 leaves
+    19_v2_dvp_direct_closed_swap_test.go:281: commitA (Alice expects ERC721 tokenId=894350819): 15178035283363941079036314571992983372155823504688254489229707134895073670933
+    19_v2_dvp_direct_closed_swap_test.go:281: commitB (Bob receives 50 USDT):            17045211954544159156533214376807320865526663104229310094111235064943246507282
+    19_v2_dvp_direct_closed_swap_test.go:281: revertCommitA (Alice fallback note):        6842876436655149436049229260765715216408532000555958862681570119732607605636
+    19_v2_dvp_direct_closed_swap_test.go:281: Alice DvP Initiator proof verified ✓
+    19_v2_dvp_direct_closed_swap_test.go:281: Bob DvP Destination proof & cross-commitment consistency verified ✓
+    19_v2_dvp_direct_closed_swap_test.go:284: Hardhat time advanced by 1020s and a new block mined
+    19_v2_dvp_direct_closed_swap_test.go:297: late destination leg rejected with SwapClosed; Bob's NFT untouched
+=== RUN   TestV2DvP_DirectClosedSwap/dvp:_destination_leg_before_the_initiator_leg
+    19_v2_dvp_direct_closed_swap_test.go:302: Alice deposited 50 USDT — commitment: 6897510039947005704807669138394610026524300687574666221227559030000884956579
+    19_v2_dvp_direct_closed_swap_test.go:302: Bob deposited ticket tokenId=558726104 — commitment: 16195883141287915733104804552921558427358476336997802285301434612426803714394
+    19_v2_dvp_direct_closed_swap_test.go:302: loadVaultMerkleTree: vault 0x5A780f9b73386967aA4D8dd48e53eEB8C9786a58 is on tree 0, which holds 11 leaves
+    19_v2_dvp_direct_closed_swap_test.go:302: loadVaultMerkleTree: vault 0xCc2e25D13b8bb0D9Cdd1D57f466Eda1D67c20B11 is on tree 0, which holds 3 leaves
+    19_v2_dvp_direct_closed_swap_test.go:304: commitA (Alice expects ERC721 tokenId=558726104): 3296502018301487629901834749644212074102842952263026375710613269449048445618
+    19_v2_dvp_direct_closed_swap_test.go:304: commitB (Bob receives 50 USDT):            6418709156029413830294933348788247574834576965000134416858144181777218154972
+    19_v2_dvp_direct_closed_swap_test.go:304: revertCommitA (Alice fallback note):        7453959136907815614059343777402147706845663521360114791376831078749123407509
+    19_v2_dvp_direct_closed_swap_test.go:304: Alice DvP Initiator proof verified ✓
+    19_v2_dvp_direct_closed_swap_test.go:304: Bob DvP Destination proof & cross-commitment consistency verified ✓
+    19_v2_dvp_direct_closed_swap_test.go:315: early destination leg rejected with SwapNotFound; swap then settled in order
+=== RUN   TestV2DvP_DirectClosedSwap/claimSwapTimeout_on_a_closed_swap
+    19_v2_dvp_direct_closed_swap_test.go:320: Alice deposited 50 USDT — commitment: 11513202851040501741260888503807528629065940392780155405864885981644148576278
+    19_v2_dvp_direct_closed_swap_test.go:320: Bob deposited ticket tokenId=191865354 — commitment: 17144165758982533759236936449186125673566173135307621593330585894489480581207
+    19_v2_dvp_direct_closed_swap_test.go:320: loadVaultMerkleTree: vault 0x5A780f9b73386967aA4D8dd48e53eEB8C9786a58 is on tree 0, which holds 13 leaves
+    19_v2_dvp_direct_closed_swap_test.go:320: loadVaultMerkleTree: vault 0xCc2e25D13b8bb0D9Cdd1D57f466Eda1D67c20B11 is on tree 0, which holds 5 leaves
+    19_v2_dvp_direct_closed_swap_test.go:322: commitA (Alice expects ERC721 tokenId=191865354): 6094597796717571597168307808311234683270372147913605167775877900328031936247
+    19_v2_dvp_direct_closed_swap_test.go:322: commitB (Bob receives 50 USDT):            8836959831377437724321764067029710786437158930790498909940199355406351118604
+    19_v2_dvp_direct_closed_swap_test.go:322: revertCommitA (Alice fallback note):        21098061788568282135163729306443898734804917705458722712009814160579667380967
+    19_v2_dvp_direct_closed_swap_test.go:322: Alice DvP Initiator proof verified ✓
+    19_v2_dvp_direct_closed_swap_test.go:322: Bob DvP Destination proof & cross-commitment consistency verified ✓
+    19_v2_dvp_direct_closed_swap_test.go:324: Hardhat time advanced by 1020s and a new block mined
+--- PASS: TestV2DvP_DirectClosedSwap (3.20s)
+    --- PASS: TestV2DvP_DirectClosedSwap/exchange:_late_leg_after_timeout_is_rejected (0.61s)
+    --- PASS: TestV2DvP_DirectClosedSwap/exchange:_normal_settlement_still_works (0.60s)
+    --- PASS: TestV2DvP_DirectClosedSwap/dvp:_late_destination_leg_after_timeout_is_rejected (0.66s)
+    --- PASS: TestV2DvP_DirectClosedSwap/dvp:_destination_leg_before_the_initiator_leg (0.63s)
+    --- PASS: TestV2DvP_DirectClosedSwap/claimSwapTimeout_on_a_closed_swap (0.66s)
+PASS
+ok  	enygma_dvp/test	3.876s

@@ -1,0 +1,101 @@
+{
+  "bluff": {
+    "note_held": 200,
+    "offer_200_proves": true,
+    "offer_300_error": "dvpInitiator proof request failed: server returned status 500: {\"error\":\"prove: constraint #5146 is not satisfied\"}",
+    "offer_300_proves": false
+  },
+  "chain": "local Hardhat, chain ID 1337",
+  "code": "raylsnetwork/Enygma a2f3930b574609e384463b1510ef6755fcc4de03, module enygma_dvp",
+  "one_private_payment_later": {
+    "bank_b_subtraction_still_says": 4700,
+    "encrypted_notes_on_chain": 4,
+    "notes_bank_b_view_key_opens": 0,
+    "true_balance_left": 3700
+  },
+  "run_started_utc": "2026-12-24T04:53:49Z",
+  "ways": [
+    {
+      "way": "1. plain tokens",
+      "a_balanceOf_bank_a": 4700,
+      "b_public_deposits_to_bank_a": null,
+      "c_encrypted_notes_on_chain": 0,
+      "c_amounts_opened_with_bank_b_view_key": null,
+      "trade_amount_bank_b_decrypted": [
+        300
+      ],
+      "d_commitments_on_chain": 0,
+      "d_guesses_tried": 0,
+      "d_notes_opened_by_guessing": null,
+      "control_same_guess_with_bank_a_salt": null,
+      "e_plain_numbers_in_settlement_txs": null,
+      "outsider_notes_opened_with_view_key": 0,
+      "bank_b_best_answer_for_balance_left": 4700,
+      "how": "one balanceOf call",
+      "true_balance_left": 4700,
+      "bank_b_checked_terms_against_commitments": false
+    },
+    {
+      "way": "2. Rayls DvP, cash deposited in public",
+      "a_balanceOf_bank_a": 0,
+      "b_public_deposits_to_bank_a": [
+        5000
+      ],
+      "c_encrypted_notes_on_chain": 2,
+      "c_amounts_opened_with_bank_b_view_key": [],
+      "trade_amount_bank_b_decrypted": [
+        300
+      ],
+      "d_commitments_on_chain": 6,
+      "d_guesses_tried": 120012,
+      "d_notes_opened_by_guessing": [
+        "Bank A: 1 bond",
+        "Bank B: 1 bond",
+        "Bank B: 300 cash"
+      ],
+      "control_same_guess_with_bank_a_salt": [
+        "Bank A: 4700 cash"
+      ],
+      "e_plain_numbers_in_settlement_txs": [],
+      "outsider_notes_opened_with_view_key": 0,
+      "bank_b_best_answer_for_balance_left": 4700,
+      "how": "public deposit minus the trade",
+      "true_balance_left": 4700,
+      "settlement_txs": [
+        "0x5d0d7d2706750bd43028a41f728eba59c7631f4072c4696e8c9d83ae92f14c62",
+        "0x5926661bdefd5a4402183f7f258c78892088ac6c9decb9089893be0ed8a4dad4"
+      ],
+      "bank_b_checked_terms_against_commitments": true
+    },
+    {
+      "way": "3. Rayls DvP, cash issued privately",
+      "a_balanceOf_bank_a": 0,
+      "b_public_deposits_to_bank_a": [],
+      "c_encrypted_notes_on_chain": 1,
+      "c_amounts_opened_with_bank_b_view_key": [],
+      "trade_amount_bank_b_decrypted": [
+        300
+      ],
+      "d_commitments_on_chain": 6,
+      "d_guesses_tried": 120012,
+      "d_notes_opened_by_guessing": [
+        "Bank A: 1 bond",
+        "Bank B: 1 bond",
+        "Bank B: 300 cash"
+      ],
+      "control_same_guess_with_bank_a_salt": [
+        "Bank A: 4700 cash"
+      ],
+      "e_plain_numbers_in_settlement_txs": [],
+      "outsider_notes_opened_with_view_key": 0,
+      "bank_b_best_answer_for_balance_left": null,
+      "how": "nothing on the chain gives Bank B a balance",
+      "true_balance_left": 4700,
+      "settlement_txs": [
+        "0x686d2f010e033921deb49b61290dd9ffeb2ffa2377a244dfd11fd425564de492",
+        "0x75738ead4eb94cd370e1b667c21228021717e71b53f33cc345b79ec99d669bc8"
+      ],
+      "bank_b_checked_terms_against_commitments": true
+    }
+  ]
+}
